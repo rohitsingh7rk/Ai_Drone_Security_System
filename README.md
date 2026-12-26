@@ -1,6 +1,6 @@
 # AI Drone Security System — RohitAI edition
 
-An educational Python and Streamlit dashboard for **simulated** drone observations and battery telemetry. It indexes descriptions in SQLite, applies rule-based alert logic, records vehicle-entry events, supports search, and offers a report and question-answering interface. No actual drone, camera feed, image recognition, drone commands, or verified identity tracking is included.
+An educational Python and Streamlit dashboard for **simulated** drone observations and battery telemetry. It indexes descriptions in SQLite, applies rule-based alert logic, records vehicle-entry events, supports search, and offers a report and question-answering interface.
 
 ## Quick start on Windows
 
@@ -129,10 +129,6 @@ In the Linux workspace, Python 3.12 compiled the source and all 14 core/mocked-p
 ![Screenshot 2](images/ph2.png)
 
 ![Screenshot 3](images/ph3.png)
-
-## GitHub
-
-Create a new repository and push the extracted source folder, not the original ZIP or .venv. The included .gitignore excludes the local environment, API keys, SQLite databases and cache files. Before making the repository public, ensure you have permission to publish the source. GitHub stores code; a Streamlit web app still needs a Python runtime to operate.
 
 ## Project files
 
