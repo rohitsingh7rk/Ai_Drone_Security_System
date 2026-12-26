@@ -122,7 +122,17 @@ $env:DRONE_MODE="demo"
 ~~~
 
 In the Linux workspace, Python 3.12 compiled the source and all 14 core/mocked-provider tests passed. Streamlit was not available from the package index in that environment, so the interactive dashboard and native Windows scripts were not executed there. Actual Gemini/Claude requests were not made. The optional GitHub Actions workflow is configured to run the offline suite on a hosted runner after pushing the source; that workflow has not been run.
+## Project Screenshots
 
+![Screenshot 1](images/ph1.png)
+
+![Screenshot 2](images/ph2.png)
+
+![Screenshot 3](images/ph3.png)
+
+![Screenshot 4](images/ph4.png)
+
+![Screenshot 5](images/ph5.png)
 ## GitHub
 
 Create a new repository and push the extracted source folder, not the original ZIP or .venv. The included .gitignore excludes the local environment, API keys, SQLite databases and cache files. Before making the repository public, ensure you have permission to publish the source. GitHub stores code; a Streamlit web app still needs a Python runtime to operate.
