@@ -130,9 +130,6 @@ In the Linux workspace, Python 3.12 compiled the source and all 14 core/mocked-p
 
 ![Screenshot 3](images/ph3.png)
 
-![Screenshot 4](images/ph4.png)
-
-![Screenshot 5](images/ph5.png)
 ## GitHub
 
 Create a new repository and push the extracted source folder, not the original ZIP or .venv. The included .gitignore excludes the local environment, API keys, SQLite databases and cache files. Before making the repository public, ensure you have permission to publish the source. GitHub stores code; a Streamlit web app still needs a Python runtime to operate.
